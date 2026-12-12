@@ -13,7 +13,7 @@
 .ariadne-board .canvas-wrapper .canvas-node.is-focused .canvas-node-container,.ariadne-board .canvas-wrapper .canvas-node.is-selected .canvas-node-container{border-color:rgba(255,255,255,.45)}
 .ariadne-board .canvas-wrapper .canvas-node-content,.ariadne-board .canvas-wrapper .canvas-node-content .markdown-embed-content{background:transparent}
 .ariadne-board .canvas-wrapper .mod-canvas-color-1 .canvas-node-container{border-color:rgba(255,93,93,.5)}
-.ariadne-board .canvas-wrapper .mod-canvas-color-1 h4{color:var(--ar-risk)}
+.ariadne-board .canvas-wrapper .mod-canvas-color-1 .canvas-node-content h4{color:var(--ar-risk)}
 .ariadne-board .canvas-wrapper .mod-canvas-color-5 .canvas-node-container{border-color:rgba(255,255,255,.34);
   background:radial-gradient(120% 70% at 50% 0%,rgba(255,255,255,.12),transparent 70%),linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03)),#0a0a0c}
 .ariadne-board .canvas-wrapper .canvas-node-content .markdown-preview-view{font-family:var(--ar-sans);font-size:15px;line-height:1.45;color:var(--ar-tx);padding:18px 22px 16px;
